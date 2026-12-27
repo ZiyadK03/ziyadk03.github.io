@@ -6,6 +6,10 @@
 <title>Ziyad Kafafi · IT Support &amp; Security Operations</title>
 <meta name="description" content="IT Support Specialist and aspiring SOC Analyst in Bel Air, MD. Builds and runs AFGTracker, a live production web app with Stripe billing. Ranks top 15% on TryHackMe's SOC path.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c1116'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' font-weight='700' fill='%234fd1c5' text-anchor='middle'%3EZK%3C/text%3E%3C/svg%3E">
+<!-- Content Security Policy as a meta tag: GitHub Pages cannot send headers. Only the font
+     loader's one-line onload handler may run, allowed by its hash. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-hashes' 'sha256-1jAmyYXcRq6zFldLe/GCgIDJBiOONdXjTLgEFMDnDSM='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- Loaded without blocking the first paint: it held the page for ~2 s on a
@@ -142,7 +146,7 @@
     <article class="card">
       <span class="ctag live">● STATUS: LIVE IN PRODUCTION</span>
       <h3>AFGTracker · bookkeeping &amp; tax-readiness platform</h3>
-      <p>Designed, built, and shipped a full-stack web app: invoices, receipts, expenses, mileage, OCR receipt capture, reports, and accountant-ready exports. Multi-tenant with database row-level security, authentication, payments, and automated tests. It runs live at afgtracker.app with 1,000+ passing tests and seven locales.</p>
+      <p>Designed, built, and shipped a full-stack web app: invoices, receipts, expenses, mileage, OCR receipt capture, reports, and accountant-ready exports. Multi-tenant with database row-level security, authentication, payments, and automated tests. It runs live at afgtracker.app with 1,900+ passing tests and seven locales.</p>
       <div class="stack"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Postgres / RLS</span><span>Clerk auth</span><span>Stripe</span><span>CI &amp; tests</span></div>
       <picture>
         <source type="image/webp" srcset="afgtracker-hero-900.webp 900w, afgtracker-hero-1800.webp 1800w" sizes="(max-width: 900px) 100vw, 900px">
@@ -163,6 +167,13 @@
     </article>
 
     <article class="card">
+        <span class="ctag">◆ APPLIED · SECURITY PROGRAM</span>
+        <h3>Security planning and email protection for a tax firm</h3>
+        <p>Arqam Financial Group prepares tax returns, so the FTC Safeguards Rule applies. I drafted its Written Information Security Plan, with a risk register, incident response steps, and a record-retention schedule. I set up SPF, DKIM and DMARC, read the aggregate reports, and moved both of the firm's domains from quarantine to reject once real mail was passing. I also review my own apps for security problems, and I ship each fix with a test that fails without it.</p>
+        <div class="stack"><span>FTC Safeguards Rule</span><span>Security planning</span><span>DMARC p=reject</span><span>Google Workspace</span><span>Secure code review</span></div>
+        <div class="btns"><a class="btn ghost" href="https://arqamfg.com" target="_blank" rel="noopener">arqamfg.com</a></div>
+      </article>
+      <article class="card">
       <span class="ctag">▲ TRAINING · TOP 15%</span>
       <h3>TryHackMe · SOC Analyst Level 1</h3>
       <p>Completed 40+ hands-on rooms across SIEM, EDR, digital forensics, incident response, phishing analysis, IOC extraction, severity rating, threat hunting, and network traffic analysis.</p>
@@ -175,8 +186,8 @@
     <div class="grid2">
       <div class="sk"><h3>Support &amp; Endpoints</h3><p>Windows 10/11, macOS, Ubuntu Linux · hardware diagnostics · install &amp; patching · remote support · ticket triage · account &amp; password resets · a full Windows-to-macOS workstation migration · end-user documentation and training</p></div>
       <div class="sk"><h3>Systems &amp; Networking</h3><p>Google Workspace administration (accounts, MFA, recovery) · DNS and domain management, including a registrar move · TCP/IP · DHCP · Tailscale WireGuard mesh · self-hosted DNS filtering (AdGuard Home in Docker and as a native service) · Linux administration · systemd services and timers · virtualization (Proxmox, VMware, VirtualBox) · PowerShell · Bash · SSH</p></div>
-      <div class="sk"><h3>Security</h3><p>SPF, DKIM and DMARC on a live business domain, with aggregate-report monitoring · Content Security Policy and security headers on two production sites · secrets management (Doppler) · MFA enforcement · AppArmor policy authoring · dependency advisory triage · endpoint hardening</p></div>
-      <div class="sk"><h3>Development &amp; Cloud</h3><p>TypeScript · Next.js / React · Python · SQL / PostgreSQL (Supabase) · Stripe billing · Clerk auth · Netlify · Cloudflare · GitHub Actions CI · Vitest (1,000+ tests) · Sentry · UptimeRobot · Git</p></div>
+      <div class="sk"><h3>Security</h3><p>SPF, DKIM and DMARC on a live business domain, with aggregate-report monitoring · Content Security Policy and security headers on two production sites · secrets management (Doppler) · MFA setup and recovery · AppArmor policy authoring · dependency advisory triage · endpoint hardening</p></div>
+      <div class="sk"><h3>Development &amp; Cloud</h3><p>TypeScript · Next.js / React · Python · SQL / PostgreSQL (Supabase) · Stripe billing · Clerk auth · Netlify · Cloudflare · GitHub Actions CI · Vitest (1,900+ tests) · Sentry · UptimeRobot · Git</p></div>
       <div class="sk wide"><h3>Training &amp; Coursework</h3><p>TryHackMe SOC Level 1 path, completed, top 15%: Splunk, ELK, Wireshark, Nmap, Suricata, phishing analysis, MITRE ATT&amp;CK · Active Directory, Windows Server and Azure (CIS 211 coursework) · CompTIA Security+ (SY0-701), in progress</p></div>
     </div>
   </section>
@@ -185,11 +196,15 @@
     <div class="shead"><span class="n mono">03</span><h2>Experience</h2></div>
     <div class="tl">
       <div class="job">
-        <div class="h"><h3>IT Administrator &amp; Digital Operations Manager · Arqam Financial Group</h3><span class="when">2021 – PRESENT</span></div>
-        <p>Sole technology resource for a financial-services firm: support every endpoint, account, mailbox, and cloud tool; administer Google Workspace; rebuilt <a href="https://www.arqamfg.com">arqamfg.com</a> and moved it from Wix to Netlify, and run its DNS and email security (SPF, DKIM, DMARC); document every fix. Built and deployed AFGTracker (above).</p>
+        <div class="h"><h3>IT Support &amp; Systems Administration · Arqam Financial Group</h3><span class="when">2021 – PRESENT</span></div>
+        <p>Part-time, about 10 hours a week, as the only IT person at a two-person family accounting firm: support every endpoint, account, mailbox, and cloud tool; administer Google Workspace; rebuilt <a href="https://www.arqamfg.com">arqamfg.com</a> and moved it from Wix to Netlify, and run its DNS and email security (SPF, DKIM, DMARC); document every fix. Built and deployed AFGTracker (above).</p>
       </div>
       <div class="job">
-        <div class="h"><h3>Delivery Associate · Tokeyi Logistics (Amazon DSP)</h3><span class="when">2025 – PRESENT</span></div>
+        <div class="h"><h3>Delivery Station Warehouse Associate (seasonal) · Amazon</h3><span class="when">OCT 2026 – PRESENT</span></div>
+        <p>Sort and stage packages to dispatch deadlines with handheld scanners; flag device faults early.</p>
+      </div>
+<div class="job">
+        <div class="h"><h3>Delivery Associate · Tokeyi Logistics (Amazon DSP)</h3><span class="when">2025 – OCT 2026</span></div>
         <p>Routing &amp; scanning systems, strict asset tracking, SLA-driven accuracy; field troubleshooting of device and reporting issues.</p>
       </div>
       <div class="job">
@@ -202,8 +217,8 @@
   <section>
     <div class="shead"><span class="n mono">04</span><h2>Education &amp; Certifications</h2></div>
     <ul class="certs">
-      <li><span class="k">IN PROGRESS</span><span><b>CompTIA Security+ SY0-701</b>, coursework in progress: CIS 210 Fundamentals of Network Security, Harford Community College, Fall 2026</span></li>
-      <li><span class="k">IN PROGRESS</span><span><b>A.A.S. Information Assurance & Cybersecurity</b>, Harford Community College · currently CIS&nbsp;210 Network Security and CIS&nbsp;211 Windows Server</span></li>
+      <li><span class="k">IN PROGRESS</span><span><b>CompTIA Security+ SY0-701</b>: studying now, exam planned for early 2027</span></li>
+      <li><span class="k">IN PROGRESS</span><span><b>A.A.S. Information Assurance & Cybersecurity</b>, Harford Community College · completed CIS 210 Network Security and CIS 211 Windows Server in Fall 2026</span></li>
       <li><span class="k">COMPLETE</span><span><b>TryHackMe SOC Level 1 Path</b>, top 15%</span></li>
     </ul>
   </section>
